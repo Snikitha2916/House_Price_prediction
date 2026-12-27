@@ -1,0 +1,149 @@
+
+/* =================================
+   HOMEPRICE - WEBSITE DESIGN
+   Ice Blue and White Theme
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Main website */
+.stApp {
+    background: #F4F9FE;
+    font-family: 'Inter', sans-serif;
+    color: #193653;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1200px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #173B63 !important;
+    font-weight: 800 !important;
+}
+
+/* Paragraphs */
+p, label, span {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #E6F3FF;
+    border-right: 1px solid #D5E9F9;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #398ACB, #2366A0);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background: #174D7C;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(35, 102, 160, 0.2);
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 10px;
+}
+
+/* Cards */
+.hp-card {
+    background: white;
+    border: 1px solid #DCECF9;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 5px 20px rgba(39, 94, 137, 0.07);
+    transition: 0.3s ease;
+}
+
+.hp-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(39, 94, 137, 0.13);
+}
+
+/* Hero section */
+.hp-hero {
+    background: linear-gradient(120deg, #DDF1FF, #FFFFFF);
+    padding: 55px 40px;
+    border-radius: 24px;
+    border: 1px solid #D8EBFA;
+    margin-bottom: 30px;
+}
+
+.hp-hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.hp-highlight {
+    color: #3185C2;
+}
+
+/* Prediction result */
+.hp-result {
+    background: linear-gradient(135deg, #DDF1FF, #FFFFFF);
+    border: 1px solid #C5E4FA;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+}
+
+.hp-price {
+    color: #176AA8;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #DCECF9;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(39, 94, 137, 0.05);
+}
+
+/* Divider */
+hr {
+    border-color: #DCECF9;
+}
+
+/* Footer */
+.hp-footer {
+    text-align: center;
+    padding: 25px;
+    color: #67849E;
+    border-top: 1px solid #DCECF9;
+    margin-top: 40px;
+}
+
+/* Responsive headings */
+@media (max-width: 768px) {
+    .hp-hero {
+        padding: 30px 20px;
+    }
+
+    .hp-hero h1 {
+        font-size: 30px;
+    }
+
+    .hp-price {
+        font-size: 28px;
+    }
+}
